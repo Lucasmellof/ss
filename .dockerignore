@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+desktop/node_modules
+desktop/dist
+desktop/dist-electron
+desktop/artifacts
+desktop/build
+dist
+tmp

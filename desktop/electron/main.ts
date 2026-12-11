@@ -9,6 +9,9 @@ import { registerUpdater } from "./updater.js";
 const root = path.dirname(fileURLToPath(import.meta.url));
 const clientRoot = path.resolve(root, "../dist/client");
 
+// Keep the capture renderer at normal process priority while minimized.
+app.commandLine.appendSwitch("disable-renderer-backgrounding");
+
 protocol.registerSchemesAsPrivileged([{ scheme: "screen-share", privileges: { standard: true, secure: true, supportFetchAPI: true } }]);
 
 const ROOM_PROTOCOL = "screen-share-room";
